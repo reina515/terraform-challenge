@@ -1,0 +1,13 @@
+
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+.terraform.lock.hcl
+
+terraform.tfvars
+*.pem
+*.key
+
+.DS_Store
+Thumbs.db
